@@ -2,11 +2,11 @@
 
 I'm a computer science and computer engineering student with interests in computer networking and operating systems.
 I enjoy experimenting with new technologies, collaborating on projects, and occasionally tinkering with electronics.
-I also have experience in game development and robotics, which you can explore on my [YouTube channel](https://www.youtube.com/@ichenglin).
+My experience also extends to game development and robotics, as showcased on my [YouTube channel](https://www.youtube.com/@ichenglin).
 
 Here are a few things I've been working on lately:
 
-- [802.11bc EBCS Uplink with Geolocation](https://github.com/ichenglin/80211bc-ebcs) with [ESP32](https://github.com/ichenglin/ebcs-esp32)
+- [802.11bc EBCS Uplink with Device Geolocation](https://github.com/ichenglin/80211bc-ebcs) for OpenWrt and its [ESP32 Implementation](https://github.com/ichenglin/ebcs-esp32)
 - [Energy-efficient Wi-Fi Localization](https://github.com/ichenglin/geolocation)
 
-For more about my background and projects, please visit [my website](https://ichenglin.com/).
+To learn more about my background and projects, please visit [my website](https://ichenglin.com/).
